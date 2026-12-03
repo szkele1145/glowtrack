@@ -1,0 +1,5 @@
+Revert naming to original format
+
+- modId: glowtrack (no hyphen)
+- name: GlowTrack
+- JAR: glowtrack-<ver>-<mc>-<loader>.jar
